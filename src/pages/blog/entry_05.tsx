@@ -71,7 +71,8 @@ function Entry05() {
             Now, basically, I haven't used a Linux UI before. I also haven't used{" "}
             <span className="text-primary font-bold">Wayland</span> or{" "}
             <span className="text-secondary">Hyprland</span> before. I only used
-            the terminal of Linux with WSL2. Since I was already familiar with [zsh]&#123;.warning&#125;,{" "}
+            the terminal of Linux with WSL2. Since I was already familiar with{" "}
+            <span className="text-tertiary">zsh</span>,{" "}
             <span className="text-success font-bold">fish</span> felt familiar to
             use. What I had to learn was how to navigate the binds and how tiling
             worked, which came naturally after a few rounds of using Ryoku Linux.

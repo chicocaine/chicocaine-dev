@@ -42,4 +42,10 @@ export const posts: BlogMeta[] = [
     date: "15-11-2026",
     label: "entry_05.md",
   },
+  {
+    id: "entry_06",
+    title: "Ryoku Linux Part 2",
+    date: "21-11-2026",
+    label: "entry_06.md",
+  },
 ];

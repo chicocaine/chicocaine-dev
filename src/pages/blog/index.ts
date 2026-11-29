@@ -48,4 +48,10 @@ export const posts: BlogMeta[] = [
     date: "21-11-2026",
     label: "entry_06.md",
   },
+  {
+    id: "entry_07",
+    title: "Gaming on Linux",
+    date: "29-11-2026",
+    label: "entry_07.md",
+  },
 ];

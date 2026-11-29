@@ -62,15 +62,15 @@ function Home() {
             <p className="text-text-muted select-none">──────────────────</p>
             <p>
               <span className="text-primary font-bold">OS:</span>{" "}
-              <span className="text-text">Ubuntu 26.04 LTS</span>
+              <span className="text-text">Arch Linux x86_64</span>
             </p>
             <p>
-              <span className="text-primary font-bold">Host:</span>{" "}
-              <span className="text-text">Windows Subsystem for Linux</span>
+              <span className="text-primary font-bold">Kernel:</span>{" "}
+              <span className="text-text">Linux 7.3.5-arch1-1</span>
             </p>
             <p>
               <span className="text-primary font-bold">Shell:</span>{" "}
-              <span className="text-text">zsh</span>
+              <span className="text-text">fish</span>
             </p>
             <p>
               <span className="text-primary font-bold">Uptime:</span>{" "}

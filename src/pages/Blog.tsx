@@ -36,6 +36,7 @@ function Blog() {
                 <span className="text-primary hover:text-quaternary transition-colors">
                   {post.label}
                 </span>
+                <span className="text-text"> {post.title}</span>
               </p>
               <p className="text-text-muted text-xs ml-4">{post.date}</p>
             </Link>
